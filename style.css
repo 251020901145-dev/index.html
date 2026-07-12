@@ -17,10 +17,12 @@ main {
 footer {
     background-color: #4caf50;
 }
+/*
 li {
     display: inline-block;
     width: 120px;
 }
+*/
 h1 {
     text-align: center;
     font-family: Georgia,serif;
