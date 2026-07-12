@@ -50,7 +50,6 @@ p {
 }
 .grid img {
     width: 100%;
-    border:2px solid #000;
 }
 .grid section {
     width: 100%;
@@ -58,7 +57,7 @@ p {
 .flex {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-;
+    justify-content: space-evenly;
 }
 header img {
     width: 200px;
